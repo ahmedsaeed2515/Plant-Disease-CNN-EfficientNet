@@ -1,0 +1,23 @@
+# Datasets and Archives
+data/
+*.zip
+*.tfrecord
+
+# Trained Models (Too large for GitHub)
+models/*.keras
+models/*.h5
+models/*.tflite
+checkpoints/
+
+# Keys and Secrets
+kaggle.json
+.env
+
+# Python Caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
